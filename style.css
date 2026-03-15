@@ -1,0 +1,150 @@
+.low-nav{
+    background-color: #044A80;
+    display: flex;
+    width: 100%;
+    height: 50px;
+    flex-wrap: wrap;
+}
+.low-nav h1{
+color: white;
+padding-left: 10px;
+}
+.low-nav a{
+    text-decoration: none;
+    font-size: 13px;
+    color: white;
+}
+.low-nav li{
+    list-style: none;
+    padding-top: 13px;
+}
+.low-nav ul{
+    display: flex;
+    gap: 30px;
+}
+.icons{
+    display: flex;
+    justify-content: flex-end;
+    gap: 30px;
+    padding-left: 490px;
+    padding-top: 11px;
+}
+.up-nav{
+        background-color: #044A80;
+height: 40px;
+width: 100%;
+    border-bottom: rgba(255, 255, 255, 0.314) 1px solid;
+
+}
+.up-nav ul{
+    display: flex;
+        background-color: #044A80;
+        gap: 15px;
+        justify-content: flex-end;
+        padding-right: 20px;
+        padding-top: 8px;
+}
+.up-nav a{
+    text-decoration: none;
+    color: white;
+}
+.up-nav li{
+    list-style: none;
+}
+img{
+    width: 400px;
+    height: 500px;
+}
+.slides{
+            background-color: #145d95;
+width: 80%;
+margin: auto;
+
+margin-top: 40px;
+}
+.news{
+    gap: 200px;
+    padding-inline: 90px;
+    padding-block: 40px;
+    margin-bottom: 50px;
+}
+.sld-txt{
+    padding-top: 80px;
+}
+.sld-txt button{
+    border-radius: 40px;
+    padding-block: 11px;
+    padding-inline: 14px;
+    margin-top: 35px;
+    background-color: white;
+    border: 2px white solid;
+}
+.cards{
+    display: flex;
+    margin-top: 40px;
+}
+.rt{
+    display: flex;
+    flex-direction: column;
+    overflow: auto;
+    margin-right: 60px;
+}
+.imgg{
+    width: 100%;
+    display: flex;
+}
+.lft img{
+    width:100%;
+    height: 50%;
+}
+.card{
+    width: 100%;
+    height: 100%;
+    padding-right: 30px;
+    padding-left: 25px;
+    padding-top: 5px;
+
+}
+.crd{
+    height: 190px;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    gap: 500px;
+}
+.lft{
+    margin-left: 75px;
+    border: none;
+    margin-top: 20px;
+    
+}
+.rank-ttl nav{
+    display: flex;
+    gap: 640px;
+    margin: auto;
+    width: 80%;
+    margin-top: 140px;
+}
+.img{
+    width: 100%;
+    display: flex;
+    padding-top: 17px;
+    object-fit: cover;
+}
+.men .card{
+    height: 80px;
+    padding-bottom: 17px;
+    border-radius: 7px;
+}
+.ran-team h5{
+    color: rgb(89, 87, 87);
+}
+.back{
+
+
+
+
+    background-image: url(https://digitalhub.fifa.com/transform/23b614f2-372b-4642-bf4b-673f0a04966a/LOS-ANGELES-WEB-3600-1715?focuspoint=0.51,0.74&io=transform:fill,aspectratio:16x9,width:3600&quality=75);
+}
+
+
